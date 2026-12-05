@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usman Asif — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, professional — a recruiter reads it in 30 seconds.
+   IDEA: a precision instrument; a career laid on one long measuring scale.
+   PICTURE: horizontal scale 2013 → today, company markers, orange pointer on now.
+   COLOUR and TYPE: aluminium, black, orange pointer; Geist 500 + Geist.
+   LAYOUT: readout above the scale, links below; then projects, experience, skills. */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f21);--ink:light-dark(#111214,#ececee);--mute:light-dark(#575a60,#a2a5ab);--line:light-dark(#c9cbcf,#34373b);--or:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+.top b{font-weight:500}.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.top nav a{text-decoration:none;color:var(--mute);padding:10px 0}.top nav a:hover{color:var(--ink)}
+.hero h1{font-size:clamp(38px,6vw,52px)}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--mute);margin:12px 0 0;max-width:46ch}
+.read{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{border-left:2px solid var(--or);padding:2px 0 2px 12px}
+.stat strong{display:block;font-size:clamp(26px,3.4vw,36px);font-weight:500;line-height:1.1;white-space:nowrap}
+.stat span{font-size:13px;color:var(--mute)}
+.fig{position:relative;height:190px;margin:40px 0 28px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:13px Geist,system-ui,sans-serif;fill:var(--mute)}
+.fig .co{fill:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--panel);font-size:15px}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.contact{margin-top:14px;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.read{grid-template-columns:1fr}.fig{height:220px}}
+</style>
+<header class="top"><b>Muhammad Usman Asif</b>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+
+<section class="band hero"><div class="wrap">
+<div class="read">
+<div><h1>Lead Software Engineer, mobile</h1>
+<p class="role">13+ years building iOS, Flutter and React Native apps for e-commerce, government, real-time messaging, healthcare and IoT.</p></div>
+<div class="stats">
+<div class="stat"><strong>13+</strong><span>years in mobile</span></div>
+<div class="stat"><strong>100+</strong><span>government apps supported</span></div>
+<div class="stat"><strong>10M+</strong><span>users at peak (Daraz)</span></div>
+</div></div>
+<div class="fig" aria-label="Career timeline from 2013 to today"><svg id="scale"></svg></div>
+<div class="cta">
+<a class="btn pri" href="#projects">See projects</a>
+<a class="btn" href="http://linkedin.com/in/usman-asif-19223045">LinkedIn</a>
+<a class="btn" href="https://github.com/usmanasif10p">GitHub</a>
+<a class="btn" href="mailto:iusmanasif@gmail.com">Email me</a>
+</div>
+<p class="contact">iusmanasif@gmail.com · +92 334 340 0506 · Karachi, Pakistan · Open to Lead / Scrum Master / Mobile PM roles</p>
+</div></section>
+
+<style>
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:15px Geist,system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:20px}
+.meta{font-size:13px;color:var(--mute)}
+.card p{margin:0;font-size:15px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.flag{display:inline-block;font-size:13px;color:var(--or);font-weight:500}
+</style>
+<section class="band alt" id="projects"><div class="wrap">
+<h2>Selected projects</h2>
+<div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.when{font-size:14px;color:var(--mute);white-space:nowrap}
+.job h3{font-size:20px;margin-bottom:6px}
+.job p{margin:0;max-width:70ch}
+@media(max-width:600px){.job{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div id="jobs"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:24px}
+.sk h3{font-size:17px;margin-bottom:8px}
+.sk p{margin:0;font-size:15px;color:var(--mute)}
+.edu{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.edu div{border-left:2px solid var(--or);padding-left:12px;font-size:15px}
+</style>
+<section class="band alt" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk" id="sk"></div>
+<div class="edu">
+<div><b>MS Software Engineering</b><br>Mohammad Ali Jinnah University · 2016–2018</div>
+<div><b>BS Electronic Engineering</b><br>Sir Syed University · 2005–2008</div>
+<div><b>Kotlin for Android App Development</b><br>Certification · 2019</div>
+</div>
+</div></section>
+
+<style>
+.foot h2{max-width:20ch}
+.foot p{color:var(--mute);margin:0 0 20px;max-width:60ch}
+.copy{font-size:14px;color:var(--mute);margin-top:14px;min-height:20px}
+</style>
+<section class="band foot" id="contact"><div class="wrap">
+<h2>Let’s talk about your mobile team</h2>
+<p>Email is the fastest way to reach me. I usually reply within a day.</p>
+<div class="cta">
+<button class="btn pri" id="cp" type="button">Copy email address</button>
+<a class="btn" href="mailto:iusmanasif@gmail.com">iusmanasif@gmail.com</a>
+<a class="btn" href="tel:+923343400506">+92 334 340 0506</a>
+<a class="btn" href="http://linkedin.com/in/usman-asif-19223045">LinkedIn</a>
+</div>
+<p class="copy" id="cpmsg" aria-live="polite"></p>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=[
+{n:'ByNext, Love2Laundry & Madame Paulette',m:'Brandigo · Lead · current',f:'Flutter',d:'Multi-tenant on-demand laundry and dry-cleaning customer apps from one Flutter codebase, plus a pickup-and-delivery rider app.',b:['Built a network monitoring and testing layer for white-box testing','Added GPS mocking to test ByNext location features','Maintaining the legacy ByNext customer app in Swift'],t:['Flutter','Dart','Multi-tenant','Swift']},
+{n:'COMERA messaging & VoIP',m:'Innovative Solutions · 2024–2026',f:'iOS',d:'Production platform for real-time chat, rich media, audio/video and conference calls.',b:['Rich messaging: voice notes, reactions, scheduled and disappearing messages','Migrated Objective-C modules to Swift with MVVM','Piloted SwiftUI inside the UIKit codebase'],t:['Swift','XMPP','WebRTC','YapDatabase']},
+{n:'Accela government inspection apps',m:'Core Technologies · Team lead',f:'iOS',d:'Inspector and Contractor app family for U.S. counties (San Diego, Alabama, Texas): permits, inspections and checklists.',b:['Led incremental Objective-C → Swift modernization','Offline-first inspections with photos, signatures and background sync','Apple Maps and Esri mapping per customer'],t:['Swift','Core Data','MVVM','Offline-first']},
+{n:'FDNY mobile app',m:'Core Technologies · Greenfield lead',f:'React Native',d:'React Native app for the New York City Fire Department, built from scratch.',b:['Full OAuth lifecycle with AppAuth','Deep-link callbacks, token exchange and refresh','Secure token handling'],t:['React Native','OAuth 2.0','AppAuth']},
+{n:'Daraz Online Shopping',m:'Daraz (Alibaba Group) · 2018–2023',f:'iOS',d:'Large e-commerce app, ~2M active users and 10M+ during major campaigns.',b:['Owned Homepage, Product Details and dMart','Ran App Store releases and post-release monitoring','Firebase A/B testing to validate product changes'],t:['Swift','Sentry','A/B testing','Scale']},
+{n:'Indoor positioning utility',m:'Freelance · 2026',f:'iOS',d:'Navigation where GPS fails, such as malls and basements.',b:['Evaluated and integrated a third-party positioning SDK','BLE and microcell-assisted triangulation','Owned the iOS integration end to end'],t:['Swift','BLE','SDK integration']},
+{n:'Energy monitoring',m:'Pragmatic Engineering Solutions · 2022',f:'iOS',d:'Live energy and site telemetry across solar, grid, wind and batteries.',b:['AWS Cognito authentication','Real-time data over AWS Amplify Pub/Sub (MQTT)','Built from scratch, solo'],t:['Swift','AWS','MQTT','IoT']},
+{n:'Istekhara prayer app',m:'Core Technologies',f:'Flutter',d:'Prayer content with in-app audio recitation, built from scratch in Flutter.',b:['Read and listen in one screen','Audio playback integration'],t:['Flutter','Audio']},
+{n:'myHughesnet',m:'10Pearls · Hughes Network Systems',f:'iOS',d:'First iOS version of the satellite internet self-service app, built from scratch.',b:['Login, dashboard, data usage graphs and billing','Push notifications','Shipped to the App Store'],t:['Objective-C','UIKit','REST']},
+{n:'Employee Portal',m:'10Pearls',f:'React Native',d:'Cross-platform employee portal, first in Xamarin, then rebuilt from scratch in React Native.',b:['One of 10 engineers picked for Xamarin training','Reusable iOS/Android UI components'],t:['React Native','Xamarin']},
+{n:'Avizia OnePass & TurtleWise',m:'10Pearls',f:'iOS',d:'Secure telehealth messaging for clinical teams, and a mentoring platform with chat and in-app purchases.',b:['Encrypted messaging, message expiry and remote wipe','Chat and premium IAP flows'],t:['iOS','Healthcare','IAP']},
+{n:'Parallel Parking App',m:'LN Technologies · 2015',f:'iOS',d:'Teaches parallel parking using phone sensors to track the car’s angle to the lane.',b:['CoreMotion, gyroscope and magnetometer fusion','Client trigonometry models, refined for accuracy'],t:['Swift','CoreMotion']}
+];
+const F=['All','Flutter','iOS','React Native'];let cur='All';
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+const drawChips=()=>{chips.innerHTML=F.map(f=>`<button class="chip" type="button" data-f="${esc(f)}" aria-pressed="${f===cur}">${esc(f)} (${f==='All'?P.length:P.filter(p=>p.f===f).length})</button>`).join('')};
+const drawGrid=()=>{grid.innerHTML=P.filter(p=>cur==='All'||p.f===cur).map(p=>`<article class="card"><span class="meta">${esc(p.m)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tags">${p.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('')};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.f;drawChips();drawGrid()});
+drawChips();drawGrid();
+
+const J=[
+['2026 – Present','Lead Software Engineer · Brandigo','Lead Flutter developer on multi-tenant customer apps (ByNext, Love2Laundry, Madame Paulette) and a rider app; also maintain a legacy Swift app.'],
+['Feb 2026','Senior Software Engineer · Freelance','Swift indoor-positioning app; SDK evaluation, integration and debugging.'],
+['Oct 2024 – Feb 2026','Senior Software Engineer · Innovative Solutions','COMERA messaging and VoIP platform; Swift, MVVM, Objective-C modernization, AI-assisted development with Cursor.'],
+['Feb 2023 – Oct 2024','Team Lead, Mobile · Core Technologies','Led 3 engineers across 100+ government apps; 1:1s, OKRs, code reviews, hiring. FDNY (React Native) and Flutter apps.'],
+['Mar 2018 – Feb 2023','Senior Software Engineer II · Daraz (Alibaba Group)','Core iOS commerce journeys and App Store releases for millions of users.'],
+['Dec 2015 – Mar 2018','Senior Software Engineer · 10Pearls','Native and cross-platform apps for international clients, including myHughesnet.'],
+['Jun 2015 – Dec 2015','iOS Developer · LN Technologies','iPhone and iPad apps, including a CoreMotion parking assistant.'],
+['Mar 2013 – Jun 2015','iOS Developer · SmartMicros','Healthcare, scheduling, messaging and speech-therapy apps.']
+];
+document.getElementById('jobs').innerHTML=J.map(j=>`<div class="job"><div class="when">${esc(j[0])}</div><div><h3>${esc(j[1])}</h3><p>${esc(j[2])}</p></div></div>`).join('');
+
+const S=[
+['Mobile','Flutter, Dart, Swift, SwiftUI, UIKit, Objective-C, React Native, Kotlin, Xamarin'],
+['Architecture','MVVM, Clean Architecture, modular design, SOLID, dependency injection, offline-first'],
+['Integrations','REST, OAuth 2.0, JWT, XMPP, WebRTC, MQTT, Firebase, AWS Cognito/Amplify, BLE'],
+['Data','Core Data, Realm, SQLite, Keychain, YapDatabase, iCloud'],
+['Delivery','CI/CD, Fastlane, GitHub Actions, Jenkins, TestFlight, XCTest, Sentry, Crashlytics, New Relic'],
+['Leadership','Team lead, mentoring, 1:1s, OKRs, code reviews, interviews, Agile/Scrum, AI-assisted engineering']
+];
+document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+
+const svg=document.getElementById('scale');
+const M=[[2013.2,'SmartMicros'],[2015.4,'LN Tech'],[2015.95,'10Pearls'],[2018.2,'Daraz'],[2023.1,'Core Tech'],[2024.8,'Innovative'],[2026.1,'Freelance'],[2026.9,'Brandigo']];
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const narrow=W<520;
+const x0=8,x1=W-8,y=H*0.62,X=v=>x0+(v-2013)/(2027-2013)*(x1-x0);let s='';
+s+=`<line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="currentColor" stroke-width="1.5"/>`;
+for(let yr=2013;yr<=2027;yr++){const big=yr%(narrow?3:1)===0||yr===2013;const xx=X(yr);s+=`<line x1="${xx}" y1="${y}" x2="${xx}" y2="${y+(big?12:6)}" stroke="currentColor" stroke-width="1"/>`;if(big&&(yr%(narrow?3:2)===1||yr===2013))s+=`<text x="${xx}" y="${y+30}" text-anchor="middle">${yr}</text>`}
+M.forEach((m,i)=>{const xx=X(m[0]),last=i===M.length-1,lvl=i%3,ty=y-26-lvl*30;
+s+=`<line x1="${xx}" y1="${y}" x2="${xx}" y2="${ty+6}" stroke="${last?'#ff4f00':'currentColor'}" stroke-width="${last?2:1}" opacity="${last?1:.45}"/>`;
+s+=`<circle cx="${xx}" cy="${y}" r="${last?6:3.5}" fill="${last?'#ff4f00':'currentColor'}"/>`;
+if(!narrow||last||i%2===0)s+=`<text class="co" x="${xx}" y="${ty}" text-anchor="${xx>W-90?'end':xx<60?'start':'middle'}">${esc(m[1])}</text>`});
+svg.style.color=getComputedStyle(document.body).color;svg.innerHTML=s};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+document.getElementById('cp').addEventListener('click',async()=>{const msg=document.getElementById('cpmsg');try{await navigator.clipboard.writeText('iusmanasif@gmail.com');msg.textContent='Email address copied.'}catch(e){msg.textContent='Copy not available here. The address is iusmanasif@gmail.com.'}});
+}
+</script>
+</body>
+</html>
